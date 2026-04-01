@@ -19,8 +19,8 @@ Architecture docs explaining WHY Bette works the way it does:
 
 - **[claude-md-architecture.md](claude-md-architecture.md)** — Layered context: global → project → directory
 - **[reference-file-design.md](reference-file-design.md)** — One-line entries, deep context elsewhere
-- **[memory-systems.md](memory-systems.md)** — What to persist, correction loops, the 200-line budget
-- **[context-hygiene.md](context-hygiene.md)** — Read for editing, delegate for reference
+- **[memory-systems.md](memory-systems.md)** — What to persist, retrieval mechanics, compaction awareness, topic file patterns, the 200-line budget
+- **[context-hygiene.md](context-hygiene.md)** — Read for editing, delegate for reference, compaction mechanics, hard limits, strategic work profiles
 - **[skill-architecture.md](skill-architecture.md)** — Forked vs interactive, output routing
 
 Plus annotated examples in [examples/](examples/).
